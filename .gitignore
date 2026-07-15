@@ -1,0 +1,36 @@
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+ENV/
+
+# Python Cache & Builds
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Jupyter Notebook Checkpoints
+*/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# Large ML Weights & Model Files (Highly recommended to avoid GitHub 100MB file limit)
+*.onnx
+*.pth
+*.bin
+
+# Output & Temporary Audios
+*.wav
+
+# Datasets and Archives
+**/data/
+*.tar.gz
+*.zip
+*.gz
+
+# OS specific files
+.DS_Store
+Thumbs.db
