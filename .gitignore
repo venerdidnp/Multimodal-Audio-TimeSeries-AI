@@ -22,9 +22,6 @@ __pycache__/
 *.pth
 *.bin
 
-# Output & Temporary Audios
-*.wav
-
 # Datasets and Archives
 **/data/
 *.tar.gz
